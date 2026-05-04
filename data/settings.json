@@ -1,0 +1,5 @@
+{
+    "dashscope_api_key": "",
+    "fetch_interval": 300,
+    "use_qwen3_model": true
+}
